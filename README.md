@@ -62,3 +62,4 @@ Set Pro-L 2's output ceiling to -1 dBTP and leave it there from day one. It trai
 FabFilter and Total Bundle are trademarks of FabFilter Software Instruments. This page is an independent write-up for Windows users and is not endorsed by or affiliated with the vendor. Plugin behavior depends on the version you own.
 
 <!-- m:045d207606 -->
+
